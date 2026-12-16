@@ -1,5 +1,5 @@
 {
-  "capturedDate": "2026-12-14",
+  "capturedDate": "2026-12-15",
   "sampleData": true,
   "hardware": [
     "iPhone 18 Pro.png",
@@ -175,12 +175,12 @@
     },
     {
       "file": "routine.webp",
-      "build": "1.2.0 (67)",
+      "build": "1.2.0 (local revision after 68)",
       "device": "iPhone 17",
       "appearance": "dark",
       "args": "--sessions-review=routine-session",
       "sampleData": true,
-      "capturedDate": "2026-12-14",
+      "capturedDate": "2026-12-15",
       "width": 1350
     },
     {
